@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<club nom="Info_Tech" 
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="club.xsd">
+
+  <!-- ═══ CATÉGORIES ═══ -->
+  <categories>
+    <categorie id="C1" libelle="Sécurité Informatique"/>
+    <categorie id="C2" libelle="Intelligence Artificielle"/>
+    <categorie id="C3" libelle="Développement Web"/>
+  </categories>
+
+  <!-- ═══ MEMBRES (8 أعضاء على الأقل) ═══ -->
+  <membres>
+    <membre id="M001" categorieRef="C1">
+      <nom>Amrani</nom>
+      <prenom>Sami</prenom>
+      <email>s.amrani@club.dz</email>
+    </membre>
+    <membre id="M002" categorieRef="C1">
+      <nom>Brahimi</nom>
+      <prenom>Lina</prenom>
+      <email>l.brahimi@club.dz</email>
+    </membre>
+    <membre id="M003" categorieRef="C2">
+      <nom>Zidane</nom>
+      <prenom>Karim</prenom>
+      <email>k.zidane@club.dz</email>
+    </membre>
+    <membre id="M004" categorieRef="C2">
+      <nom>Mansouri</nom>
+      <prenom>Fatiha</prenom>
+      <email>f.mansouri@club.dz</email>
+    </membre>
+    <membre id="M005" categorieRef="C3">
+      <nom>Khedis</nom>
+      <prenom>Omar</prenom>
+      <email>o.khedis@club.dz</email>
+    </membre>
+    <membre id="M006" categorieRef="C3">
+      <nom>Haddad</nom>
+      <prenom>Amel</prenom>
+      <email>a.haddad@club.dz</email>
+    </membre>
+    <membre id="M007" categorieRef="C1">
+      <nom>Belkacem</nom>
+      <prenom>Yacine</prenom>
+      <email>y.belkacem@club.dz</email>
+    </membre>
+    <membre id="M008" categorieRef="C2">
+      <nom>Saidi</nom>
+      <prenom>Meriem</prenom>
+      <email>m.saidi@club.dz</email>
+    </membre>
+  </membres>
+
+  <!-- ═══ CONCOURS (3 مسابقات على الأقل) ═══ -->
+  <concours>
+    <!-- مسابقة الأمن السيبراني -->
+    <concours id="CO1" categorieRef="C1" date="2026-05-15" coefficient="1.5">
+      <titre>Cyber Defense Challenge</titre>
+      <participants>
+        <participant membreRef="M001">
+          <complexite>85</complexite>
+          <tempsExecution>120</tempsExecution>
+        </participant>
+        <participant membreRef="M002">
+          <complexite>75</complexite>
+          <tempsExecution>150</tempsExecution>
+        </participant>
+        <participant membreRef="M007">
+          <complexite>90</complexite>
+          <tempsExecution>110</tempsExecution>
+        </participant>
+      </participants>
+    </concours>
+
+    <!-- مسابقة الذكاء الاصطناعي -->
+    <concours id="CO2" categorieRef="C2" date="2026-05-20" coefficient="2.0">
+      <titre>AI Innovation Cup</titre>
+      <participants>
+        <participant membreRef="M003">
+          <complexite>80</complexite>
+          <tempsExecution>200</tempsExecution>
+        </participant>
+        <participant membreRef="M004">
+          <complexite>95</complexite>
+          <tempsExecution>180</tempsExecution>
+        </participant>
+        <participant membreRef="M008">
+          <complexite>88</complexite>
+          <tempsExecution>190</tempsExecution>
+        </participant>
+      </participants>
+    </concours>
+
+    <!-- مسابقة تطوير الويب -->
+    <concours id="CO3" categorieRef="C3" date="2026-05-25" coefficient="1.2">
+      <titre>Web Dev Sprint</titre>
+      <participants>
+        <participant membreRef="M005">
+          <complexite>70</complexite>
+          <tempsExecution>300</tempsExecution>
+        </participant>
+        <participant membreRef="M006">
+          <complexite>85</complexite>
+          <tempsExecution>250</tempsExecution>
+        </participant>
+      </participants>
+    </concours>
+  </concours>
+</club>
