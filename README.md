@@ -1,2 +1,16 @@
-# Club-Management-XML
-Mini-projet XML/PHP pour la gestion du club Info_Tech.  Technologies: PHP8, SimpleXML, XPath, CSS3.  Fonctions: Gestion des membres (CRUD), inscription aux concours, leaderboard dynamique.  Données: Stockage sécurisé dans club.xml avec validation XSD. Réalisé par: MOHAMED DEHMAN &amp; MOHAMED AMINE DJOUAMMA.
+# 🏆 Club Info_Tech - Gestion des Concours
+Projet académique réalisé par **MOHAMED DEHMAN** & **AMINE DJOUAMMA**.
+
+## 📝 Description
+Ce projet permet de gérer les membres d'un club technologique en utilisant **PHP** et **XML** comme base de données.
+
+## 🚀 Fonctionnalités
+- Affichage dynamique des membres et des concours.
+- Inscription des membres aux concours avec calcul de score.
+- Suppression des membres directement dans le fichier XML.
+- Leaderboard automatisé.
+
+## 🛠️ Technologies
+- **PHP 8**
+- **XML / XPath**
+- **CSS3**
